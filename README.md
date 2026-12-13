@@ -316,6 +316,8 @@ Equip your browser with tools for quick and efficient SEO insights on the go.
 
 - [XML Sitemap Checker](https://www.xml-sitemaps.com/validate-xml-sitemap.html) - Validates XML sitemaps for errors.
 
+- [DotMoose IP Canonicalization Checker](https://dotmoose.com/ip-canonicalization-checker/) - Free checker for whether a site's bare IP address redirects to the domain, serves the same homepage, or returns an inconclusive result, with a CDN and shared hosting caveat.
+
 
 ## Social Media & Open Graph
 
